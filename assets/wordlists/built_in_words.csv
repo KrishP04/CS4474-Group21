@@ -1,0 +1,31 @@
+answer,prompt,hint,level
+cat,A small domesticated feline,Says meow,Beginner
+ice,Frozen water,Melts into water,Beginner
+school,A place where student learns,Has teachers,Beginner
+cow,A farm animal that says moo,Gives Milk,Beginner
+bird,A flying animal with feathers,Has wings,Beginner
+apple,A red fruit,Keeps doctor away,Beginner
+banana,A yellow fruit,Monkeys love it,Beginner
+water,A drink you need every day,Essential for life,Beginner
+book,Something you read,Found in libraries,Beginner
+chair,Something you sit on,Found at a table,Beginner
+teacher,A person who teaches,Works in class,Intermediate
+library,A place to borrow books,Very quiet,Intermediate
+pencil,Used to write on paper,Usually yellow,Intermediate
+phone,A device used to call people,Fits in your hand,Intermediate
+bicycle,A vehicle with two wheels,You pedal it,Intermediate
+garden,A place where flowers grow,Outside the house,Intermediate
+window,A glass opening in a wall,You can look through it,Intermediate
+repeat,To do again,Starts with r,Intermediate
+essential,Very important,Starts with e,Intermediate
+computer,A machine for learning and games,Has a screen,Intermediate
+usable,Meaning easy to use,Related to usability,Advanced
+comprehend,To understand clearly,Means understand,Advanced
+significant,Very important,Big impact,Advanced
+improve,To make better,Enhance,Advanced
+strategy,A detailed plan,Used in games,Advanced
+structure,A way something is arranged,Starts with s,Advanced
+creative,Good at making new ideas,Starts with c,Advanced
+knowledge,What you learn from study,Starts with k,Advanced
+accurate,Correct and exact,Starts with a,Advanced
+interface,The part users interact with,Used in HCI,Advanced
